@@ -254,14 +254,7 @@ This project demonstrates my ability to design and implement **scalable, product
 
 ---
 
-# 💥 FINAL ADVICE (IMPORTANT)
 
-When recruiters see this:
-
-👉 They will NOT see “student project”  
-👉 They will see **consulting-level ML system design**
-
----
 
 If you want next level:
 - I can design a **visual architecture diagram (VERY powerful for recruiters)**
